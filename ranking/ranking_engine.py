@@ -18,7 +18,6 @@ def rank_candidates(results, jd_text):
         resume_chunk = documents[i]
         metadata = metadatas[i]
         distance = distances[i]
-
         semantic_score = convert_distance_to_similarity(distance)
 
         skill_score, jd_skills, resume_skills, matched_skills = calculate_skill_match(
